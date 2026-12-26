@@ -1,3 +1,6 @@
+// GHOSTVALE: every ghost you lay to rest takes one road home with them.
+// Mercy severs a named phantom route; banishment keeps the road and raises the hunt.
+// Explore 18 regions, 108 landmarks, 324 tasks and 36 ghosts across the vale.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
