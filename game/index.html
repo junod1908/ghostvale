@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#070f1d" />
+  <title>GHOSTVALE — every ghost you lay to rest takes one road home with them · 18 regions · 108 landmarks · 324 tasks · 36 ghosts · 144 phantom routes · 12 charms · 3 endings</title>
+  <style>
+    html {
+      background: #070f1d;
+      color-scheme: dark;
+    }
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      height: 100dvh;
+    }
+    canvas {
+      width: min(100vw, 177.77778dvh);
+      aspect-ratio: 16/9;
+      touch-action: manipulation;
+    }
+    canvas:focus-visible {
+      outline: 2px solid #ffd58e;
+      outline-offset: -3px;
+    }
+    output {
+      position: absolute;
+      clip-path: inset(100%);
+    }
+  </style>
+  <canvas
+    width="1280"
+    height="720"
+    tabindex="0"
+    aria-label="Ghostvale. Every ghost you lay to rest takes one road home with them. Press Enter to start or H for controls."
+    >A Lantern Keeper journeys through the world of the dead.</canvas
+  >
+  <output aria-live="polite"></output>
+  <script defer src="src/world-data.js"></script>
+  <script defer src="src/paint.js"></script>
+  <script defer src="src/audio.js"></script>
+  <script defer src="src/weather.js"></script>
+  <script defer src="src/npcs.js"></script>
+  <script defer src="src/roads.js"></script>
+  <script defer src="src/player.js"></script>
+  <script defer src="src/combat.js"></script>
+  <script defer src="src/tasks.js"></script>
+  <script defer src="src/keeper.js"></script>
+  <script defer src="src/scenery.js"></script>
+  <script defer src="src/figures.js"></script>
+  <script defer src="src/departure.js"></script>
+  <script defer src="src/cover.js"></script>
+  <script defer src="src/render-world.js"></script>
+  <script defer src="src/map.js"></script>
+  <script defer src="src/hud.js"></script>
+  <script defer src="src/input.js"></script>
+  <script defer src="src/main.js"></script>
+</html>
